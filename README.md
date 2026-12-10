@@ -9,13 +9,17 @@
     <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&pause=1200&color=FF5A1F&center=true&vCenter=true&width=760&lines=Engineering+Scalable+Solutions%2C+Powered+by+Artificial+Intelligence;National+Hackathon+Winner+%C2%B7+Full-Stack+Web+%C2%B7+AI+%26+Desktop+Apps" alt="Engineering Scalable Solutions, Powered by Artificial Intelligence" />
   </a>
 
-  <p align="center">
-    <a href="https://vedantwankhade.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-FF5A1F?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
-    <a href="https://vedantwankhade.netlify.app/resume/Vedant_Wankhade_Resume.pdf"><img src="https://img.shields.io/badge/Resume_PDF-111111?style=for-the-badge&logo=readthedocs&logoColor=FF5A1F" alt="Resume" /></a>
-    <a href="https://www.linkedin.com/in/vedant-wankhade123"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="mailto:vedantwankhade47@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://github.com/vedantwankhade123"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  </p>
+  <table align="center">
+    <tr>
+      <td align="center">
+        <a href="https://vedantwankhade.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-FF5A1F?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>&nbsp;
+        <a href="https://vedantwankhade.netlify.app/resume/Vedant_Wankhade_Resume.pdf"><img src="https://img.shields.io/badge/Resume_PDF-111111?style=for-the-badge&logo=readthedocs&logoColor=FF5A1F" alt="Resume" /></a>&nbsp;
+        <a href="https://www.linkedin.com/in/vedant-wankhade123"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+        <a href="mailto:vedantwankhade47@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;
+        <a href="https://github.com/vedantwankhade123"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+      </td>
+    </tr>
+  </table>
 
   <img src="./assets/divider.svg" alt="Divider" width="100%" />
 </div>
@@ -212,21 +216,17 @@
 ## 📫 Let's Connect
 
 <div align="center">
-  <a href="https://vedantwankhade.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-FF5A1F?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://vedantwankhade.netlify.app/resume/Vedant_Wankhade_Resume.pdf">
-    <img src="https://img.shields.io/badge/Resume-111111?style=for-the-badge&logo=readthedocs&logoColor=FF5A1F" alt="Resume" />
-  </a>
-  <a href="https://www.linkedin.com/in/vedant-wankhade123">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:vedantwankhade47@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/vedantwankhade123">
-    <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <table align="center">
+    <tr>
+      <td align="center">
+        <a href="https://vedantwankhade.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-FF5A1F?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>&nbsp;
+        <a href="https://vedantwankhade.netlify.app/resume/Vedant_Wankhade_Resume.pdf"><img src="https://img.shields.io/badge/Resume-111111?style=for-the-badge&logo=readthedocs&logoColor=FF5A1F" alt="Resume" /></a>&nbsp;
+        <a href="https://www.linkedin.com/in/vedant-wankhade123"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+        <a href="mailto:vedantwankhade47@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;
+        <a href="https://github.com/vedantwankhade123"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+      </td>
+    </tr>
+  </table>
 </div>
 
 <br />
