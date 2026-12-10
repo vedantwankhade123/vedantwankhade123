@@ -15,7 +15,9 @@
 
 ## ✦ About
 
-> **Full Stack Developer** with a strong foundation in modern web development and a growing interest in AI-powered applications. I enjoy building scalable, real-world solutions — from intelligent agents to complete web platforms — using the MERN stack and modern APIs. Continuously exploring new technologies, I aim to grow into a proficient full-stack developer who builds impactful, production-ready projects.
+<p align="center">
+  <strong>Full Stack Developer</strong> with a strong foundation in modern web development and a growing interest in AI-powered applications. I enjoy building scalable, real-world solutions — from intelligent agents to complete web platforms — using the MERN stack and modern APIs. Continuously exploring new technologies, I aim to grow into a proficient full-stack developer who builds impactful, production-ready projects.
+</p>
 
 - 🎯 **Focused on:** `Full Stack` · `AI` · `UI/UX`
 - 📍 **Based in:** Amravati, Maharashtra, India
