@@ -72,29 +72,45 @@
 
 ## 🚀 Featured Work
 
-<div align="left">
-  <img src="./assets/card-brown.svg" alt="01 Brown AI" width="100%" />
-  <br />
-  <a href="https://usebrown.online/"><img src="./assets/pbtn-explore-brown.svg" alt="Explore Brown" /></a>&nbsp;<a href="https://github.com/vedantwankhade123/Brown/releases/latest/download/Brown-AI-Setup.exe"><img src="./assets/pbtn-windows.svg" alt="Windows" /></a>&nbsp;<a href="https://github.com/vedantwankhade123/Brown-Mobile/releases/latest/download/Brown-AI-Mobile.apk"><img src="./assets/pbtn-android.svg" alt="Android APK" /></a>&nbsp;<a href="https://github.com/vedantwankhade123/Brown"><img src="./assets/pbtn-github.svg" alt="GitHub" /></a>
+<table width="100%">
+  <tr>
+    <td align="left">
+      <img src="./assets/card-brown.svg" alt="01 Brown AI" width="100%" />
+      <br />
+      <a href="https://usebrown.online/"><img src="./assets/pbtn-explore-brown.svg" alt="Explore Brown" /></a>&nbsp;<a href="https://github.com/vedantwankhade123/Brown/releases/latest/download/Brown-AI-Setup.exe"><img src="./assets/pbtn-windows.svg" alt="Windows" /></a>&nbsp;<a href="https://github.com/vedantwankhade123/Brown-Mobile/releases/latest/download/Brown-AI-Mobile.apk"><img src="./assets/pbtn-android.svg" alt="Android APK" /></a>&nbsp;<a href="https://github.com/vedantwankhade123/Brown"><img src="./assets/pbtn-github.svg" alt="GitHub" /></a>
+    </td>
+  </tr>
+</table>
 
-  <br /><br />
+<table width="100%">
+  <tr>
+    <td align="left">
+      <img src="./assets/card-ekdanta.svg" alt="02 Ekdanta" width="100%" />
+      <br />
+      <a href="https://ekdanta-c4074.web.app/"><img src="./assets/pbtn-visit-site.svg" alt="Visit Site" /></a>
+    </td>
+  </tr>
+</table>
 
-  <img src="./assets/card-ekdanta.svg" alt="02 Ekdanta" width="100%" />
-  <br />
-  <a href="https://ekdanta-c4074.web.app/"><img src="./assets/pbtn-visit-site.svg" alt="Visit Site" /></a>
+<table width="100%">
+  <tr>
+    <td align="left">
+      <img src="./assets/card-eph.svg" alt="03 Engineering Project Hub" width="100%" />
+      <br />
+      <a href="https://engineeringprojecthub.online/"><img src="./assets/pbtn-visit-site.svg" alt="Visit Site" /></a>
+    </td>
+  </tr>
+</table>
 
-  <br /><br />
-
-  <img src="./assets/card-eph.svg" alt="03 Engineering Project Hub" width="100%" />
-  <br />
-  <a href="https://engineeringprojecthub.online/"><img src="./assets/pbtn-visit-site.svg" alt="Visit Site" /></a>
-
-  <br /><br />
-
-  <img src="./assets/card-neucv.svg" alt="04 NeuCV" width="100%" />
-  <br />
-  <img src="./assets/pbtn-ai-resume.svg" alt="AI Resume Builder" />
-</div>
+<table width="100%">
+  <tr>
+    <td align="left">
+      <img src="./assets/card-neucv.svg" alt="04 NeuCV" width="100%" />
+      <br />
+      <img src="./assets/pbtn-ai-resume.svg" alt="AI Resume Builder" />
+    </td>
+  </tr>
+</table>
 
 <div align="center">
   <img src="./assets/divider.svg" alt="Divider" width="100%" />
