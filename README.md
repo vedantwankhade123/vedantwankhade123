@@ -72,39 +72,29 @@
 
 ## 🚀 Featured Work
 
-### `01` · 🔥 Brown AI — *Featured Project*
-> **Local AI Workspace for Windows & Android.** Automate tasks, search your files, and talk to AI — with on-device models, optional cloud AI, and Wi-Fi sync across Ollama, Hugging Face, vLLM, LM Studio, OpenRouter, Google Gemini, OpenAI, Anthropic Claude, DeepSeek, and Groq.
+<div align="center">
+  <img src="./assets/card-brown.svg" alt="01 Brown AI" width="100%" />
+  <br />
+  <a href="https://usebrown.online/"><img src="./assets/pbtn-explore-brown.svg" alt="Explore Brown" /></a>&nbsp;<a href="https://github.com/vedantwankhade123/Brown/releases/latest/download/Brown-AI-Setup.exe"><img src="./assets/pbtn-windows.svg" alt="Windows" /></a>&nbsp;<a href="https://github.com/vedantwankhade123/Brown-Mobile/releases/latest/download/Brown-AI-Mobile.apk"><img src="./assets/pbtn-android.svg" alt="Android APK" /></a>&nbsp;<a href="https://github.com/vedantwankhade123/Brown"><img src="./assets/pbtn-github.svg" alt="GitHub" /></a>
 
-- **Tech:** `Electron` · `React Native` · `On-Device & Cloud AI`
+  <br /><br />
 
-[![Explore Brown](https://img.shields.io/badge/Explore_Brown-FF5A1F?style=for-the-badge&logo=vercel&logoColor=white)](https://usebrown.online/) [![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/vedantwankhade123/Brown/releases/latest/download/Brown-AI-Setup.exe) [![Android APK](https://img.shields.io/badge/Android_APK-3DDC84?style=for-the-badge&logo=android&logoColor=black)](https://github.com/vedantwankhade123/Brown-Mobile/releases/latest/download/Brown-AI-Mobile.apk) [![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vedantwankhade123/Brown)
+  <img src="./assets/card-ekdanta.svg" alt="02 Ekdanta" width="100%" />
+  <br />
+  <a href="https://ekdanta-c4074.web.app/"><img src="./assets/pbtn-visit-site.svg" alt="Visit Site" /></a>
 
----
+  <br /><br />
 
-### `02` · Ekdanta — *E-commerce Website*
-> A client storefront with product browsing, checkout, and secure payments.
+  <img src="./assets/card-eph.svg" alt="03 Engineering Project Hub" width="100%" />
+  <br />
+  <a href="https://engineeringprojecthub.online/"><img src="./assets/pbtn-visit-site.svg" alt="Visit Site" /></a>
 
-- **Tech:** `Next.js` · `React` · `Firebase` · `Tailwind`
+  <br /><br />
 
-[![Visit Site](https://img.shields.io/badge/Visit_Site-FF5A1F?style=for-the-badge&logo=firebase&logoColor=white)](https://ekdanta-c4074.web.app/)
-
----
-
-### `03` · Engineering Project Hub — *Project Marketplace*
-> An engineering project marketplace with custom build requests.
-
-- **Tech:** `React` · `Vite` · `Firebase` · `Leaflet` · `Tailwind`
-
-[![Visit Site](https://img.shields.io/badge/Visit_Site-FF5A1F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://engineeringprojecthub.online/)
-
----
-
-### `04` · NeuCV — *Resume Builder*
-> A resume builder with ready-to-use templates and AI writing assistance.
-
-- **Tech:** `Vue.js` · `Python` · `FastAPI`
-
-![AI Resume Builder](https://img.shields.io/badge/AI_Resume_Builder-262626?style=for-the-badge&logo=fastapi&logoColor=FF5A1F)
+  <img src="./assets/card-neucv.svg" alt="04 NeuCV" width="100%" />
+  <br />
+  <img src="./assets/pbtn-ai-resume.svg" alt="AI Resume Builder" />
+</div>
 
 <div align="center">
   <img src="./assets/divider.svg" alt="Divider" width="100%" />
