@@ -6,7 +6,7 @@
   <br />
 
   <a href="https://vedantwankhade.netlify.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&pause=1000&color=FF5A1F&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+%26+UI%2FUX+Designer;Building+AI-Powered+Apps+%26+Agents;Creator+of+Brown+AI+(Windows+%26+Android);MERN+%26+Next.js+Engineer+%7C+B.Tech+CSE+'27" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&pause=1200&color=FF5A1F&center=true&vCenter=true&width=760&lines=Engineering+Scalable+Solutions%2C+Powered+by+Artificial+Intelligence;National+Hackathon+Winner+%C2%B7+Full-Stack+Web+%C2%B7+AI+%26+Desktop+Apps" alt="Engineering Scalable Solutions, Powered by Artificial Intelligence" />
   </a>
 
   <p align="center">
