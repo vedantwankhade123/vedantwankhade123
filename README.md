@@ -8,11 +8,7 @@
   <h2>Engineering Scalable Solutions,<br /><em>Powered by Artificial Intelligence</em></h2>
   <p><em>National Hackathon Winner · Full-Stack Web · AI &amp; Desktop Applications</em></p>
 
-  <table align="center">
-    <tr>
-      <td align="center" valign="middle"><a href="https://vedantwankhade.netlify.app/"><img src="./assets/btn-portfolio.svg" alt="Portfolio" align="absmiddle" /></a>&nbsp;<a href="https://vedantwankhade.netlify.app/resume/Vedant_Wankhade_Resume.pdf"><img src="./assets/btn-resume.svg" alt="Resume PDF" align="absmiddle" /></a>&nbsp;<a href="https://www.linkedin.com/in/vedant-wankhade123"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" align="absmiddle" /></a>&nbsp;<a href="mailto:vedantwankhade47@gmail.com"><img src="./assets/btn-email.svg" alt="Email" align="absmiddle" /></a>&nbsp;<a href="https://github.com/vedantwankhade123"><img src="./assets/btn-github.svg" alt="GitHub" align="absmiddle" /></a></td>
-    </tr>
-  </table>
+  <p align="center"><a href="https://vedantwankhade.netlify.app/"><img src="./assets/btn-portfolio.svg" alt="Portfolio" /></a><a href="https://vedantwankhade.netlify.app/resume/Vedant_Wankhade_Resume.pdf"><img src="./assets/btn-resume.svg" alt="Resume PDF" /></a><a href="https://www.linkedin.com/in/vedant-wankhade123"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" /></a><a href="mailto:vedantwankhade47@gmail.com"><img src="./assets/btn-email.svg" alt="Email" /></a><a href="https://github.com/vedantwankhade123"><img src="./assets/btn-github.svg" alt="GitHub" /></a></p>
 
   <img src="./assets/divider.svg" alt="Divider" width="100%" />
 </div>
@@ -209,11 +205,7 @@
 ## 📫 Let's Connect
 
 <div align="center">
-  <table align="center">
-    <tr>
-      <td align="center" valign="middle"><a href="https://vedantwankhade.netlify.app/"><img src="./assets/btn-portfolio.svg" alt="Portfolio" align="absmiddle" /></a>&nbsp;<a href="https://vedantwankhade.netlify.app/resume/Vedant_Wankhade_Resume.pdf"><img src="./assets/btn-resume.svg" alt="Resume PDF" align="absmiddle" /></a>&nbsp;<a href="https://www.linkedin.com/in/vedant-wankhade123"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" align="absmiddle" /></a>&nbsp;<a href="mailto:vedantwankhade47@gmail.com"><img src="./assets/btn-email.svg" alt="Email" align="absmiddle" /></a>&nbsp;<a href="https://github.com/vedantwankhade123"><img src="./assets/btn-github.svg" alt="GitHub" align="absmiddle" /></a></td>
-    </tr>
-  </table>
+  <p align="center"><a href="https://vedantwankhade.netlify.app/"><img src="./assets/btn-portfolio.svg" alt="Portfolio" /></a><a href="https://vedantwankhade.netlify.app/resume/Vedant_Wankhade_Resume.pdf"><img src="./assets/btn-resume.svg" alt="Resume PDF" /></a><a href="https://www.linkedin.com/in/vedant-wankhade123"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" /></a><a href="mailto:vedantwankhade47@gmail.com"><img src="./assets/btn-email.svg" alt="Email" /></a><a href="https://github.com/vedantwankhade123"><img src="./assets/btn-github.svg" alt="GitHub" /></a></p>
 </div>
 
 <br />
