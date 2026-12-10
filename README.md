@@ -75,38 +75,37 @@
 <table width="100%">
   <tr>
     <td align="left">
-      <img src="./assets/card-brown.svg" alt="01 Brown AI" width="100%" />
-      <br />
+      <h3>01 · 🔥 Brown AI</h3>
+      <p><strong>Featured Project</strong> · <em>Local AI Workspace (Windows &amp; Android)</em></p>
+      <p>Automate tasks, search your files, and talk to AI — with on-device models, optional cloud AI, and Wi-Fi sync across Ollama, Hugging Face, vLLM, LM Studio, OpenRouter, Google Gemini, OpenAI, Anthropic Claude, DeepSeek &amp; Groq.</p>
+      <p><strong>Tech:</strong> Electron · React Native · On-Device &amp; Cloud AI</p>
       <a href="https://usebrown.online/"><img src="./assets/pbtn-explore-brown.svg" alt="Explore Brown" /></a>&nbsp;<a href="https://github.com/vedantwankhade123/Brown/releases/latest/download/Brown-AI-Setup.exe"><img src="./assets/pbtn-windows.svg" alt="Windows" /></a>&nbsp;<a href="https://github.com/vedantwankhade123/Brown-Mobile/releases/latest/download/Brown-AI-Mobile.apk"><img src="./assets/pbtn-android.svg" alt="Android APK" /></a>&nbsp;<a href="https://github.com/vedantwankhade123/Brown"><img src="./assets/pbtn-github.svg" alt="GitHub" /></a>
     </td>
   </tr>
-</table>
-
-<table width="100%">
   <tr>
     <td align="left">
-      <img src="./assets/card-ekdanta.svg" alt="02 Ekdanta" width="100%" />
-      <br />
+      <h3>02 · Ekdanta</h3>
+      <p><em>E-commerce Website</em></p>
+      <p>A client storefront with product browsing, checkout, and secure payments.</p>
+      <p><strong>Tech:</strong> Next.js · React · Firebase · Tailwind</p>
       <a href="https://ekdanta-c4074.web.app/"><img src="./assets/pbtn-visit-site.svg" alt="Visit Site" /></a>
     </td>
   </tr>
-</table>
-
-<table width="100%">
   <tr>
     <td align="left">
-      <img src="./assets/card-eph.svg" alt="03 Engineering Project Hub" width="100%" />
-      <br />
+      <h3>03 · Engineering Project Hub</h3>
+      <p><em>Project Marketplace</em></p>
+      <p>An engineering project marketplace with custom build requests.</p>
+      <p><strong>Tech:</strong> React · Vite · Firebase · Leaflet · Tailwind</p>
       <a href="https://engineeringprojecthub.online/"><img src="./assets/pbtn-visit-site.svg" alt="Visit Site" /></a>
     </td>
   </tr>
-</table>
-
-<table width="100%">
   <tr>
     <td align="left">
-      <img src="./assets/card-neucv.svg" alt="04 NeuCV" width="100%" />
-      <br />
+      <h3>04 · NeuCV</h3>
+      <p><em>Resume Builder</em></p>
+      <p>A resume builder with ready-to-use templates and AI writing assistance.</p>
+      <p><strong>Tech:</strong> Vue.js · Python · FastAPI</p>
       <img src="./assets/pbtn-ai-resume.svg" alt="AI Resume Builder" />
     </td>
   </tr>
