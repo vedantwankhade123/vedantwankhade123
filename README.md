@@ -72,7 +72,7 @@
 
 ## 🚀 Featured Work
 
-<div align="center">
+<div align="left">
   <img src="./assets/card-brown.svg" alt="01 Brown AI" width="100%" />
   <br />
   <a href="https://usebrown.online/"><img src="./assets/pbtn-explore-brown.svg" alt="Explore Brown" /></a>&nbsp;<a href="https://github.com/vedantwankhade123/Brown/releases/latest/download/Brown-AI-Setup.exe"><img src="./assets/pbtn-windows.svg" alt="Windows" /></a>&nbsp;<a href="https://github.com/vedantwankhade123/Brown-Mobile/releases/latest/download/Brown-AI-Mobile.apk"><img src="./assets/pbtn-android.svg" alt="Android APK" /></a>&nbsp;<a href="https://github.com/vedantwankhade123/Brown"><img src="./assets/pbtn-github.svg" alt="GitHub" /></a>
