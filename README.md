@@ -45,25 +45,27 @@
         <h3 align="center">🤖 AI-Powered Full-Stack Apps</h3>
         <p align="center"><em>Web platforms &amp; intelligent agents</em></p>
         <p align="center">Building scalable full-stack projects with React, Node, and MongoDB — including AI features with Gemini, agents, and speech APIs that ship to production.</p>
-        <p align="center">
-          <img src="https://skillicons.dev/icons?i=react,nodejs,mongodb,python,postgres&theme=dark" alt="AI Full-Stack Icons" />
-        </p>
       </td>
       <td width="33%" valign="top">
         <h3 align="center">📱 Web, Mobile &amp; Desktop</h3>
         <p align="center"><em>Cross-platform project delivery</em></p>
         <p align="center">From client e-commerce sites to hybrid AI agents for desktop and mobile, developing responsive apps across devices and real user workflows.</p>
-        <p align="center">
-          <img src="https://skillicons.dev/icons?i=nextjs,firebase,js,vite,git,github&theme=dark" alt="Cross-Platform Icons" />
-        </p>
       </td>
       <td width="33%" valign="top">
         <h3 align="center">🎨 UI / UX Design</h3>
         <p align="center"><em>Interfaces that feel intentional</em></p>
         <p align="center">Designing and refining apps, websites, and software experiences with clean layouts, clear hierarchy, and smooth interaction.</p>
-        <p align="center">
-          <img src="https://skillicons.dev/icons?i=figma,html,css,tailwind,ts&theme=dark" alt="UI UX Design Icons" />
-        </p>
+      </td>
+    </tr>
+    <tr>
+      <td width="33%" align="center" valign="middle">
+        <img src="https://skillicons.dev/icons?i=react,nodejs,mongodb,python,postgres&theme=dark" alt="AI Full-Stack Icons" />
+      </td>
+      <td width="33%" align="center" valign="middle">
+        <img src="https://skillicons.dev/icons?i=nextjs,firebase,js,vite,git,github&theme=dark" alt="Cross-Platform Icons" />
+      </td>
+      <td width="33%" align="center" valign="middle">
+        <img src="https://skillicons.dev/icons?i=figma,html,css,tailwind,ts&theme=dark" alt="UI UX Design Icons" />
       </td>
     </tr>
   </table>
