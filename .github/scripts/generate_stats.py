@@ -100,8 +100,8 @@ def build_stats_svg(user: dict) -> str:
         )
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" width="480" height="270">
-  <rect width="480" height="270" rx="14" fill="#0d0d0d" stroke="#262626" stroke-width="1.2" />
-  <text x="28" y="38" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="18" font-weight="800" fill="#FF5A1F">Vedant's GitHub Stats</text>
+  <rect width="480" height="270" rx="14" fill="none" stroke="#262626" stroke-width="1.2" />
+  <text x="28" y="38" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#FF5A1F">Vedant's GitHub Stats</text>
   <line x1="28" y1="52" x2="452" y2="52" stroke="#262626" stroke-width="1" />
   {"".join(row_svg)}
 </svg>
@@ -151,8 +151,8 @@ def build_langs_svg(user: dict) -> str:
       <rect x="28" y="68" width="424" height="10" rx="5" />
     </clipPath>
   </defs>
-  <rect width="480" height="270" rx="14" fill="#0d0d0d" stroke="#262626" stroke-width="1.2" />
-  <text x="28" y="38" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="18" font-weight="800" fill="#FF5A1F">Most Used Languages</text>
+  <rect width="480" height="270" rx="14" fill="none" stroke="#262626" stroke-width="1.2" />
+  <text x="28" y="38" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#FF5A1F">Most Used Languages</text>
   <line x1="28" y1="52" x2="452" y2="52" stroke="#262626" stroke-width="1" />
   <g clip-path="url(#barClip)">
     {"".join(bar_rects)}
@@ -214,8 +214,8 @@ def build_activity_svg(user: dict) -> str:
       <stop offset="100%" stop-color="#FF5A1F" stop-opacity="0.02" />
     </linearGradient>
   </defs>
-  <rect width="1000" height="270" rx="16" fill="#0d0d0d" stroke="#262626" stroke-width="1.2" />
-  <text x="30" y="36" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="18" font-weight="800" fill="#FF5A1F">Commit &amp; Contribution Activity (Last 30 Days)</text>
+  <rect width="1000" height="270" rx="16" fill="none" stroke="#262626" stroke-width="1.2" />
+  <text x="30" y="36" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#FF5A1F">Commit &amp; Contribution Activity (Last 30 Days)</text>
   <text x="970" y="36" text-anchor="end" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#a0a0a0">{total_30} contributions</text>
   {"".join(grid_lines)}
   <path d="{area_d}" fill="url(#areaGrad)" />

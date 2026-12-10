@@ -180,9 +180,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=vedantwankhade123&hide_border=true&background=0d0d0d&ring=FF5A1F&fire=FF5A1F&currStreakLabel=FF5A1F&sideLabels=e5e5e5&currStreakNum=ffffff&sideNums=ffffff&dates=a0a0a0">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=vedantwankhade123&hide_border=true&background=00000000&ring=FF5A1F&fire=FF5A1F&currStreakLabel=FF5A1F&sideLabels=e5e5e5&currStreakNum=ffffff&sideNums=ffffff&dates=a0a0a0">
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=vedantwankhade123&hide_border=true&background=00000000&ring=FF5A1F&fire=FF5A1F&currStreakLabel=FF5A1F">
-    <img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=vedantwankhade123&hide_border=true&background=0d0d0d&ring=FF5A1F&fire=FF5A1F&currStreakLabel=FF5A1F&sideLabels=e5e5e5&currStreakNum=ffffff&sideNums=ffffff&dates=a0a0a0">
+    <img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=vedantwankhade123&hide_border=true&background=00000000&ring=FF5A1F&fire=FF5A1F&currStreakLabel=FF5A1F&sideLabels=e5e5e5&currStreakNum=ffffff&sideNums=ffffff&dates=a0a0a0">
   </picture>
 </div>
 
