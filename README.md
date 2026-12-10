@@ -193,16 +193,8 @@
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vedantwankhade123&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=FF5A1F&icon_color=FF5A1F&text_color=e5e5e5">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=vedantwankhade123&show_icons=true&hide_border=true&bg_color=00000000&title_color=FF5A1F&icon_color=FF5A1F">
-    <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=vedantwankhade123&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=FF5A1F&icon_color=FF5A1F&text_color=e5e5e5" width="48%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vedantwankhade123&layout=compact&hide_border=true&hide=html,css&custom_title=Most%20Used%20Languages&bg_color=0d0d0d&title_color=FF5A1F&text_color=e5e5e5">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vedantwankhade123&layout=compact&hide_border=true&hide=html,css&custom_title=Most%20Used%20Languages&bg_color=00000000&title_color=FF5A1F">
-    <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedantwankhade123&layout=compact&hide_border=true&hide=html,css&custom_title=Most%20Used%20Languages&bg_color=0d0d0d&title_color=FF5A1F&text_color=e5e5e5" width="48%">
-  </picture>
+  <img alt="GitHub Stats" src="./assets/github-stats.svg" width="48%">
+  <img alt="Top Languages" src="./assets/top-langs.svg" width="48%">
 </div>
 
 <br />
@@ -218,11 +210,7 @@
 <br />
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=vedantwankhade123&bg_color=0d0d0d&color=FF5A1F&line=FF5A1F&point=ffffff&area=true&area_color=FF5A1F&hide_border=true&custom_title=Commit%20%26%20Contribution%20Activity">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=vedantwankhade123&bg_color=ffffff&color=FF5A1F&line=FF5A1F&point=111111&area=true&area_color=FF5A1F&hide_border=true&custom_title=Commit%20%26%20Contribution%20Activity">
-    <img alt="GitHub Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=vedantwankhade123&bg_color=0d0d0d&color=FF5A1F&line=FF5A1F&point=ffffff&area=true&area_color=FF5A1F&hide_border=true&custom_title=Commit%20%26%20Contribution%20Activity" width="100%">
-  </picture>
+  <img alt="GitHub Activity Graph" src="./assets/activity-graph.svg" width="100%">
 </div>
 
 <br />

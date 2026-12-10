@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" width="480" height="270">
+  <defs>
+    <clipPath id="barClip">
+      <rect x="28" y="68" width="424" height="10" rx="5" />
+    </clipPath>
+  </defs>
+  <rect width="480" height="270" rx="14" fill="#0d0d0d" stroke="#262626" stroke-width="1.2" />
+  <text x="28" y="38" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="18" font-weight="800" fill="#FF5A1F">Most Used Languages</text>
+  <line x1="28" y1="52" x2="452" y2="52" stroke="#262626" stroke-width="1" />
+  <g clip-path="url(#barClip)">
+    <rect x="28.00" y="68" width="250.67" height="10" fill="#f1e05a" /><rect x="278.67" y="68" width="154.94" height="10" fill="#3178c6" /><rect x="433.62" y="68" width="10.17" height="10" fill="#3572A5" /><rect x="443.79" y="68" width="3.98" height="10" fill="#f34b7d" /><rect x="447.77" y="68" width="2.90" height="10" fill="#7355dd" /><rect x="450.67" y="68" width="1.33" height="10" fill="#A97BFF" />
+  </g>
+  <circle cx="34" cy="110" r="5" fill="#f1e05a" /><text x="46" y="114" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13.5" fill="#e5e5e5">JavaScript <tspan fill="#a0a0a0">59.1%</tspan></text><circle cx="252" cy="110" r="5" fill="#3178c6" /><text x="264" y="114" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13.5" fill="#e5e5e5">TypeScript <tspan fill="#a0a0a0">36.5%</tspan></text><circle cx="34" cy="144" r="5" fill="#3572A5" /><text x="46" y="148" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13.5" fill="#e5e5e5">Python <tspan fill="#a0a0a0">2.4%</tspan></text><circle cx="252" cy="144" r="5" fill="#f34b7d" /><text x="264" y="148" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13.5" fill="#e5e5e5">C++ <tspan fill="#a0a0a0">0.9%</tspan></text><circle cx="34" cy="178" r="5" fill="#7355dd" /><text x="46" y="182" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13.5" fill="#e5e5e5">C# <tspan fill="#a0a0a0">0.7%</tspan></text><circle cx="252" cy="178" r="5" fill="#A97BFF" /><text x="264" y="182" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13.5" fill="#e5e5e5">Kotlin <tspan fill="#a0a0a0">0.3%</tspan></text>
+  <text x="28" y="238" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11.5" fill="#737373">Calculated across owned repositories (excluding HTML/CSS)</text>
+</svg>
