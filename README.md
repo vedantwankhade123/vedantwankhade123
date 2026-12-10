@@ -1,148 +1,183 @@
 <div align="center">
-  <img src="./assets/main.png" alt="Vedant Wankhade Banner" width="100%" />
+  <a href="https://vedantwankhade.netlify.app/">
+    <img src="./assets/hero-banner.svg" alt="Vedant Wankhade — Full Stack Developer & UI UX Designer" width="100%" />
+  </a>
 
   <br />
-  <br />
 
-  <a href="https://github.com/vedantwankhade123">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;UI%2FUX+Designer;Building+Scalable+Products;MERN+Stack+Engineer;Problem+Solver" alt="Typing SVG" />
+  <a href="https://vedantwankhade.netlify.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&pause=1000&color=FF5A1F&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+%26+UI%2FUX+Designer;Building+AI-Powered+Apps+%26+Agents;Creator+of+Brown+AI+(Windows+%26+Android);MERN+%26+Next.js+Engineer+%7C+B.Tech+CSE+'27" alt="Typing SVG" />
   </a>
 
   <p align="center">
-    <strong>Enthusiastic Coder | Full-Stack Developer | UI/UX Designer</strong>
+    <a href="https://vedantwankhade.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-FF5A1F?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://vedantwankhade.netlify.app/resume/Vedant_Wankhade_Resume.pdf"><img src="https://img.shields.io/badge/Resume_PDF-111111?style=for-the-badge&logo=readthedocs&logoColor=FF5A1F" alt="Resume" /></a>
+    <a href="https://www.linkedin.com/in/vedant-wankhade123"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:vedantwankhade47@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://github.com/vedantwankhade123"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   </p>
-  
-  <p align="center">
-    I am a passionate software engineer from India, focusing on building premium, interactive web applications with an emphasis on seamless UI/UX design. I enjoy creating sophisticated architectures utilizing the MERN stack and keeping up with the modern programming era.
-  </p>
-  
+
   <img src="./assets/divider.svg" alt="Divider" width="100%" />
 </div>
 
-## 🚀 Tech Stack
+## ✦ About
+
+> **Full Stack Developer** with a strong foundation in modern web development and a growing interest in AI-powered applications. I enjoy building scalable, real-world solutions — from intelligent agents to complete web platforms — using the MERN stack and modern APIs. Continuously exploring new technologies, I aim to grow into a proficient full-stack developer who builds impactful, production-ready projects.
+
+- 🎯 **Focused on:** `Full Stack` · `AI` · `UI/UX`
+- 📍 **Based in:** Amravati, Maharashtra, India
+- 🎓 **Education:** Pursuing **B.Tech CSE (2023–2027)** at **G.H. Raisoni University** (`8.74 CGPA`), with depth in full-stack development, AI, and databases.
+- 🚀 **Currently:** Training through **Sheryians Cohort 3.0 (AI Powered)** and shipping real client & personal projects — from e-commerce platforms to **Brown AI** for Windows and Android, with on-device models, optional cloud AI, and local device pairing.
 
 <div align="center">
-  
-  <h3>🌐 Frontend</h3>
-  <table align="center" border="0" cellpadding="0" cellspacing="0">
-    <tr>
-      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=react&theme=light" width="48" /><br/>React</td>
-      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=html&theme=light" width="48" /><br/>HTML5</td>
-      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=css&theme=light" width="48" /><br/>CSS3</td>
-      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=js&theme=light" width="48" /><br/>JavaScript</td>
-      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=ts&theme=light" width="48" /><br/>TypeScript</td>
-      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=tailwind&theme=light" width="48" /><br/>Tailwind</td>
-      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=vite&theme=light" width="48" /><br/>Vite</td>
-      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=figma&theme=light" width="48" /><br/>Figma</td>
-    </tr>
-  </table>
-  
   <br />
-  <br />
-  
-  <h3>⚙️ Backend</h3>
-  <table align="center" border="0" cellpadding="0" cellspacing="0">
-    <tr>
-      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=nodejs&theme=light" width="48" /><br/>Node.js</td>
-      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=express&theme=light" width="48" /><br/>Express.js</td>
-      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=python&theme=light" width="48" /><br/>Python</td>
-    </tr>
-  </table>
-  
-  <br />
-  <br />
-
-  <h3>🗄️ Database</h3>
-  <table align="center" border="0" cellpadding="0" cellspacing="0">
-    <tr>
-      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=mongodb&theme=light" width="48" /><br/>MongoDB</td>
-      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=firebase&theme=light" width="48" /><br/>Firebase</td>
-      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=mysql&theme=light" width="48" /><br/>MySQL</td>
-      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=postgres&theme=light" width="48" /><br/>PostgreSQL</td>
-    </tr>
-  </table>
-
-  <br />
-  <br />
-
-  <h3>🧠 AI & ML</h3>
-  <table align="center" border="0" cellpadding="0" cellspacing="0">
-    <tr>
-      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=python&theme=light" width="48" /><br/>Python</td>
-      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=tensorflow&theme=light" width="48" /><br/>TensorFlow</td>
-      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=pytorch&theme=light" width="48" /><br/>PyTorch</td>
-      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=scikitlearn&theme=light" width="48" /><br/>Scikit-Learn</td>
-    </tr>
-  </table>
-
-  <br />
-  <br />
-
-  <h3>🛠️ Tools</h3>
-  <table align="center" border="0" cellpadding="0" cellspacing="0">
-    <tr>
-      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=git&theme=light" width="48" /><br/>Git</td>
-      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=github&theme=light" width="48" /><br/>GitHub</td>
-      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=vscode&theme=light" width="48" /><br/>VS Code</td>
-      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=postman&theme=light" width="48" /><br/>Postman</td>
-      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=docker&theme=light" width="48" /><br/>Docker</td>
-    </tr>
-  </table>
-
-</div>
-
-<div align="center">
+  <img src="./assets/stats-strip.svg" alt="Portfolio Stats: 8.74 Current CGPA, 10+ Projects Shipped, 2 Certificates, 5+ Participations" width="100%" />
+  <br /><br />
   <img src="./assets/divider.svg" alt="Divider" width="100%" />
 </div>
 
-## 💻 Featured Projects
+## ✸ Expertise & Tech Stack
 
 <div align="center">
   <table>
     <tr>
-      <td width="50%" valign="top">
-        <h3 align="center">🔍 AI Leak & Anomaly Detection</h3>
-        <p align="center">An intelligent system designed to detect leaks and anomalies efficiently using modern artificial intelligence techniques.</p>
-        <p align="center"><strong>Tech Stack:</strong> Python, AI/ML Libraries</p>
-        <p align="center"><a href="https://github.com/vedantwankhade123/AI-POWERED-LEAK-AND-ANOMALY-DETECTION-SYSTEM"><img src="https://img.shields.io/badge/View_Repository-0f172a?style=for-the-badge&logo=github&logoColor=white" /></a></p>
+      <td width="33%" valign="top">
+        <h3 align="center">🤖 AI-Powered Full-Stack Apps</h3>
+        <p align="center"><em>Web platforms &amp; intelligent agents</em></p>
+        <p align="center">Building scalable full-stack projects with React, Node, and MongoDB — including AI features with Gemini, agents, and speech APIs that ship to production.</p>
+        <p align="center">
+          <img src="https://skillicons.dev/icons?i=react,nodejs,mongodb,python,postgres&theme=dark" alt="AI Full-Stack Icons" />
+        </p>
       </td>
-      <td width="50%" valign="top">
-        <h3 align="center">🏥 Healbook</h3>
-        <p align="center">A comprehensive application focused on healthcare and medical tracking, built with strong TypeScript foundations.</p>
-        <p align="center"><strong>Tech Stack:</strong> TypeScript, Node.js</p>
-        <p align="center"><a href="https://github.com/vedantwankhade123/healbook"><img src="https://img.shields.io/badge/View_Repository-0f172a?style=for-the-badge&logo=github&logoColor=white" /></a></p>
+      <td width="33%" valign="top">
+        <h3 align="center">📱 Web, Mobile &amp; Desktop</h3>
+        <p align="center"><em>Cross-platform project delivery</em></p>
+        <p align="center">From client e-commerce sites to hybrid AI agents for desktop and mobile, developing responsive apps across devices and real user workflows.</p>
+        <p align="center">
+          <img src="https://skillicons.dev/icons?i=nextjs,firebase,js,vite,git,github&theme=dark" alt="Cross-Platform Icons" />
+        </p>
       </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top">
-        <h3 align="center">🌐 Eph-Hub</h3>
-        <p align="center">A robust hub platform for centralized communications and seamless user management.</p>
-        <p align="center"><strong>Tech Stack:</strong> React, Node.js, Express</p>
-        <p align="center"><a href="https://github.com/vedantwankhade123/Eph-Hub"><img src="https://img.shields.io/badge/View_Repository-0f172a?style=for-the-badge&logo=github&logoColor=white" /></a></p>
-      </td>
-      <td width="50%" valign="top">
-        <h3 align="center">✨ Portfolio Website</h3>
-        <p align="center">Premium, interactive portfolio of Vedant Wankhade built with React, Vite, GSAP, and Tailwind CSS. Includes a synchronized live voice tour.</p>
-        <p align="center"><strong>Tech Stack:</strong> TypeScript, React, Vite, GSAP, Tailwind CSS</p>
-        <p align="center"><a href="https://github.com/vedantwankhade123/Portfolio-Website"><img src="https://img.shields.io/badge/View_Repository-0f172a?style=for-the-badge&logo=github&logoColor=white" /></a></p>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top">
-        <h3 align="center">🛒 Ekdanta E-Commerce</h3>
-        <p align="center">A stylish and responsive e-commerce solution providing a seamless shopping experience for users.</p>
-        <p align="center"><strong>Tech Stack:</strong> MERN Stack</p>
-        <p align="center"><a href="https://github.com/vedantwankhade123/Ekdanta-Ecommerce"><img src="https://img.shields.io/badge/View_Repository-0f172a?style=for-the-badge&logo=github&logoColor=white" /></a></p>
-      </td>
-      <td width="50%" valign="top">
-        <h3 align="center">🎨 Drawgit</h3>
-        <p align="center">An innovative digital drawing and version control integration tool for developers and designers.</p>
-        <p align="center"><strong>Tech Stack:</strong> HTML, CSS, JavaScript</p>
-        <p align="center"><a href="https://github.com/vedantwankhade123/Drawgit"><img src="https://img.shields.io/badge/View_Repository-0f172a?style=for-the-badge&logo=github&logoColor=white" /></a></p>
+      <td width="33%" valign="top">
+        <h3 align="center">🎨 UI / UX Design</h3>
+        <p align="center"><em>Interfaces that feel intentional</em></p>
+        <p align="center">Designing and refining apps, websites, and software experiences with clean layouts, clear hierarchy, and smooth interaction.</p>
+        <p align="center">
+          <img src="https://skillicons.dev/icons?i=figma,html,css,tailwind,ts&theme=dark" alt="UI UX Design Icons" />
+        </p>
       </td>
     </tr>
   </table>
 </div>
+
+<div align="center">
+  <img src="./assets/divider.svg" alt="Divider" width="100%" />
+</div>
+
+## 🚀 Featured Work
+
+### `01` · 🔥 Brown AI — *Featured Project*
+> **A local AI workspace for Windows and Android.** Automate tasks, search your files, and talk to AI — with on-device models, optional cloud AI, and Wi-Fi sync.
+
+- **Stack:** `Electron` · `React Native` · `On-Device & Cloud AI`
+- **Supported AI Providers:** `Ollama` · `Hugging Face` · `vLLM` · `LM Studio` · `OpenRouter` · `Google Gemini` · `OpenAI` · `Anthropic Claude` · `DeepSeek` · `Groq`
+- **Links:**
+  [![Explore Brown](https://img.shields.io/badge/Explore_Brown-FF5A1F?style=for-the-badge&logo=vercel&logoColor=white)](https://usebrown.online/)
+  [![Windows Setup](https://img.shields.io/badge/Windows_.exe-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/vedantwankhade123/Brown/releases/latest/download/Brown-AI-Setup.exe)
+  [![Android APK](https://img.shields.io/badge/Android_APK-3DDC84?style=for-the-badge&logo=android&logoColor=black)](https://github.com/vedantwankhade123/Brown-Mobile/releases/latest/download/Brown-AI-Mobile.apk)
+  [![GitHub Repo](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vedantwankhade123/Brown)
+
+<br />
+
+<div align="center">
+  <table>
+    <tr>
+      <td width="33%" valign="top">
+        <h3 align="center">02 · Ekdanta</h3>
+        <p align="center"><em>E-commerce Website</em></p>
+        <p align="center">A client storefront with product browsing, checkout, and secure payments.</p>
+        <p align="center"><strong>Tech:</strong> Next.js · React · Firebase · Tailwind</p>
+        <p align="center">
+          <a href="https://ekdanta-c4074.web.app/"><img src="https://img.shields.io/badge/Visit_Site-FF5A1F?style=for-the-badge&logo=firebase&logoColor=white" alt="Visit Ekdanta" /></a>
+        </p>
+      </td>
+      <td width="33%" valign="top">
+        <h3 align="center">03 · Engineering Project Hub</h3>
+        <p align="center"><em>Project Marketplace</em></p>
+        <p align="center">An engineering project marketplace with custom build requests.</p>
+        <p align="center"><strong>Tech:</strong> React · Vite · Firebase · Leaflet · Tailwind</p>
+        <p align="center">
+          <a href="https://engineeringprojecthub.online/"><img src="https://img.shields.io/badge/Visit_Site-FF5A1F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Engineering Project Hub" /></a>
+        </p>
+      </td>
+      <td width="33%" valign="top">
+        <h3 align="center">04 · NeuCV</h3>
+        <p align="center"><em>Resume Builder</em></p>
+        <p align="center">A resume builder with ready-to-use templates and AI writing assistance.</p>
+        <p align="center"><strong>Tech:</strong> Vue.js · Python · FastAPI</p>
+        <p align="center">
+          <img src="https://img.shields.io/badge/AI_Resume_Builder-262626?style=for-the-badge&logo=fastapi&logoColor=FF5A1F" alt="NeuCV" />
+        </p>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<div align="center">
+  <img src="./assets/divider.svg" alt="Divider" width="100%" />
+</div>
+
+## 🎓 Academic Path
+
+<div align="center">
+  <table>
+    <tr>
+      <td width="33%" valign="top">
+        <h3 align="center">Secondary (10th SSC)</h3>
+        <p align="center"><strong>97%</strong> · 2020–2021</p>
+        <p align="center">Prabodhan Vidyalaya<br/><em>Secondary School Certificate · Strong core subject foundation &amp; board exam excellence</em></p>
+      </td>
+      <td width="33%" valign="top">
+        <h3 align="center">🔥 Bachelor's (B.Tech CSE)</h3>
+        <p align="center"><strong>8.74 CGPA</strong> · 2023–2027</p>
+        <p align="center">G.H. Raisoni University, Amravati<br/><em>Computer Science &amp; Engineering · Focus: Full Stack, AI, DBMS</em></p>
+      </td>
+      <td width="33%" valign="top">
+        <h3 align="center">Higher Secondary (12th)</h3>
+        <p align="center"><strong>61%</strong> · 2022–2023</p>
+        <p align="center">P.R. Pote Patil Jr. College<br/><em>HSC Vocational (PCM) · Physics, Chemistry, Maths · Amravati</em></p>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<div align="center">
+  <img src="./assets/divider.svg" alt="Divider" width="100%" />
+</div>
+
+## 🏆 Certifications & Achievements
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📜 Certifications</h3>
+      <ul>
+        <li><strong>HackerRank</strong> — JavaScript (Basic) <em>(Verified)</em></li>
+        <li><strong>Udemy · Abdul Bari</strong> — Python Programming <em>(DSA, OOP &amp; clean coding)</em></li>
+        <li><strong>Sheryians Coding School</strong> — Cohort 3.0 · AI Powered <em>(In Progress)</em></li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🥇 Awards &amp; Competitions</h3>
+      <ul>
+        <li><strong>HackGenX (Feb 2026)</strong> — Consolation Prize for <em>AI-Powered Leak &amp; Anomaly Detection in Urban Water Infra</em> (Sipna COET)</li>
+        <li><strong>Codorithm 2K25 (Feb 2025)</strong> — State-Level Coding Competition (Sipna COET)</li>
+        <li><strong>MACCS-2024 (May 2024)</strong> — <strong>3rd Rank</strong> · Research Poster Presentation, International Conference (G.H. Raisoni University)</li>
+        <li><strong>Circuitron 2024 (Apr 2024)</strong> — <strong>2nd Winner</strong> (G.H. Raisoni University)</li>
+        <li><strong>Rackathon (Mar 2024)</strong> — National Level Innovation &amp; Design Competition</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
   <img src="./assets/divider.svg" alt="Divider" width="100%" />
@@ -152,79 +187,36 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vedantwankhade123&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=vedantwankhade123&show_icons=true&theme=default&hide_border=true&bg_color=00000000">
-    <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=vedantwankhade123&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" width="48%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vedantwankhade123&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=FF5A1F&icon_color=FF5A1F&text_color=e5e5e5">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=vedantwankhade123&show_icons=true&hide_border=true&bg_color=00000000&title_color=FF5A1F&icon_color=FF5A1F">
+    <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=vedantwankhade123&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=FF5A1F&icon_color=FF5A1F&text_color=e5e5e5" width="48%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vedantwankhade123&layout=compact&theme=tokyonight&hide_border=true&hide=html,css&custom_title=Most%20Used%20Languages&bg_color=00000000">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vedantwankhade123&layout=compact&theme=default&hide_border=true&hide=html,css&custom_title=Most%20Used%20Languages&bg_color=00000000">
-    <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedantwankhade123&layout=compact&theme=tokyonight&hide_border=true&hide=html,css&custom_title=Most%20Used%20Languages&bg_color=00000000" width="48%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vedantwankhade123&layout=compact&hide_border=true&hide=html,css&custom_title=Most%20Used%20Languages&bg_color=0d0d0d&title_color=FF5A1F&text_color=e5e5e5">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vedantwankhade123&layout=compact&hide_border=true&hide=html,css&custom_title=Most%20Used%20Languages&bg_color=00000000&title_color=FF5A1F">
+    <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedantwankhade123&layout=compact&hide_border=true&hide=html,css&custom_title=Most%20Used%20Languages&bg_color=0d0d0d&title_color=FF5A1F&text_color=e5e5e5" width="48%">
   </picture>
 </div>
 
-<br/>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=vedantwankhade123&theme=tokyonight&hide_border=true&background=00000000">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=vedantwankhade123&theme=default&hide_border=true&background=00000000">
-    <img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=vedantwankhade123&theme=tokyonight&hide_border=true&background=00000000">
-  </picture>
-</div>
-
-<br/>
+<br />
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=vedantwankhade123&theme=tokyonight&hide_border=true&bg_color=00000000">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=vedantwankhade123&theme=default&hide_border=true&bg_color=00000000">
-    <img alt="Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=vedantwankhade123&theme=tokyonight&hide_border=true&bg_color=00000000" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=vedantwankhade123&hide_border=true&background=0d0d0d&ring=FF5A1F&fire=FF5A1F&currStreakLabel=FF5A1F&sideLabels=e5e5e5&currStreakNum=ffffff&sideNums=ffffff&dates=a0a0a0">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=vedantwankhade123&hide_border=true&background=00000000&ring=FF5A1F&fire=FF5A1F&currStreakLabel=FF5A1F">
+    <img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=vedantwankhade123&hide_border=true&background=0d0d0d&ring=FF5A1F&fire=FF5A1F&currStreakLabel=FF5A1F&sideLabels=e5e5e5&currStreakNum=ffffff&sideNums=ffffff&dates=a0a0a0">
   </picture>
 </div>
 
-<div align="center">
-  <img src="./assets/divider.svg" alt="Divider" width="100%" />
-</div>
-
-## 🐍 Contribution Graph
+<br />
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vedantwankhade123/VedantWankhade/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vedantwankhade123/VedantWankhade/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/vedantwankhade123/VedantWankhade/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vedantwankhade123/vedantwankhade123/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vedantwankhade123/vedantwankhade123/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/vedantwankhade123/vedantwankhade123/output/github-contribution-grid-snake-dark.svg">
   </picture>
 </div>
-
-<div align="center">
-  <img src="./assets/divider.svg" alt="Divider" width="100%" />
-</div>
-
-## 🎯 Current Focus
-
-<div align="center">
-  <table>
-    <tr>
-      <td>🌱 <strong>Currently Learning:</strong> Advanced MERN Stack Architectures & UI/UX Principles</td>
-      <td>🛠️ <strong>Working On:</strong> Full-Stack Applications with intuitive User Interfaces</td>
-    </tr>
-    <tr>
-      <td>🤝 <strong>Looking to Collaborate on:</strong> Open Source React, Node.js, & Design Projects</td>
-      <td>💬 <strong>Ask Me About:</strong> Frontend Development, UI/UX, React, & Backend APIs</td>
-    </tr>
-  </table>
-</div>
-
-<div align="center">
-  <img src="./assets/divider.svg" alt="Divider" width="100%" />
-</div>
-
-## ⚡ Fun Facts
-
-- 🎨 **Design meets Code:** I love bridging the gap between aesthetic design and functional logic.
-- 🚀 **Performance First:** My applications are designed to be fast, responsive, and beautifully structured.
-- 🕵️ **Problem Solver:** Crafting seamless user experiences and robust architectures keeps my brain sharp.
 
 <div align="center">
   <img src="./assets/divider.svg" alt="Divider" width="100%" />
@@ -233,27 +225,33 @@
 ## 📫 Let's Connect
 
 <div align="center">
-  <a href="https://vedantwankhade.online">
-    <img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=Vercel&logoColor=white" alt="Portfolio" />
+  <a href="https://vedantwankhade.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-FF5A1F?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/in/vedantwankhade123">
+  <a href="https://vedantwankhade.netlify.app/resume/Vedant_Wankhade_Resume.pdf">
+    <img src="https://img.shields.io/badge/Resume-111111?style=for-the-badge&logo=readthedocs&logoColor=FF5A1F" alt="Resume" />
+  </a>
+  <a href="https://www.linkedin.com/in/vedant-wankhade123">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:vedantwankhade47@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/vedantwankhade123">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </div>
-<br/>
+
+<br />
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=vedantwankhade123&label=Profile%20views&color=38bdf8&style=flat-square" alt="Visitor Count" />
+  <img src="https://komarev.com/ghpvc/?username=vedantwankhade123&label=Profile%20views&color=FF5A1F&style=flat-square" alt="Visitor Count" />
 </div>
 
-<br/>
+<br />
 
 <div align="center">
-  <img src="./assets/footer.svg" alt="Footer" width="100%" />
+  <a href="https://vedantwankhade.netlify.app/">
+    <img src="./assets/footer.svg" alt="Vedant Wankhade — Let's build something impactful together." width="100%" />
+  </a>
 </div>

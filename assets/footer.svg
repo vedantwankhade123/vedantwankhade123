@@ -1,15 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 100" width="800" height="100">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180">
   <defs>
     <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0f172a" />
-      <stop offset="100%" stop-color="#1e293b" />
+      <stop offset="0%" stop-color="#0d0d0d" />
+      <stop offset="50%" stop-color="#160c07" />
+      <stop offset="100%" stop-color="#2a1005" />
     </linearGradient>
-    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#818cf8" />
-      <stop offset="100%" stop-color="#38bdf8" />
-    </linearGradient>
+    <radialGradient id="footerGlow" cx="50%" cy="100%" r="60%">
+      <stop offset="0%" stop-color="#FF5A1F" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#0d0d0d" stop-opacity="0" />
+    </radialGradient>
   </defs>
-  <rect width="800" height="100" rx="15" fill="url(#footerBg)" />
-  <text x="400" y="55" font-family="'Inter', 'Segoe UI', sans-serif" font-weight="700" font-size="16" fill="url(#textGrad)" text-anchor="middle" letter-spacing="1">Designed &amp; Developed by Vedant Wankhade</text>
-  <text x="400" y="75" font-family="'Inter', 'Segoe UI', sans-serif" font-weight="400" font-size="12" fill="#94a3b8" text-anchor="middle">Building the future, one line of code at a time.</text>
+
+  <rect width="1200" height="180" rx="18" fill="url(#footerBg)" stroke="#262626" stroke-width="1.2" />
+  <rect width="1200" height="180" rx="18" fill="url(#footerGlow)" />
+
+  <text x="600" y="55" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Let's build something <tspan fill="#FF5A1F">impactful</tspan> together.</text>
+  <text x="600" y="82" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" fill="#a0a0a0">Full-stack developer crafting projects, interfaces, and AI-powered experiences.</text>
+
+  <!-- Oversized Outlined Watermark -->
+  <text x="600" y="152" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="64" font-weight="900" letter-spacing="2" fill="none" stroke="#FF5A1F" stroke-opacity="0.32" stroke-width="1.4">VEDANT WANKHADE</text>
 </svg>

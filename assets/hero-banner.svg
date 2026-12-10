@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0d0d" />
+      <stop offset="55%" stop-color="#111111" />
+      <stop offset="100%" stop-color="#0d0d0d" />
+    </linearGradient>
+    <radialGradient id="orangeGlow" cx="50%" cy="100%" r="65%" fx="50%" fy="100%">
+      <stop offset="0%" stop-color="#FF5A1F" stop-opacity="0.45" />
+      <stop offset="45%" stop-color="#c2410c" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#0d0d0d" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="topGlow" cx="15%" cy="15%" r="40%">
+      <stop offset="0%" stop-color="#FF5A1F" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0d0d0d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF5A1F" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FF5A1F" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#FF5A1F" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Base Card -->
+  <rect width="1200" height="340" rx="20" fill="url(#bgGrad)" stroke="#262626" stroke-width="1.5" />
+  <rect width="1200" height="340" rx="20" fill="url(#orangeGlow)" />
+  <rect width="1200" height="340" rx="20" fill="url(#topGlow)" />
+
+  <!-- Subtle Grid Dots -->
+  <g fill="#ffffff" opacity="0.04">
+    <circle cx="80" cy="60" r="1.5" /><circle cx="140" cy="60" r="1.5" /><circle cx="200" cy="60" r="1.5" />
+    <circle cx="1000" cy="60" r="1.5" /><circle cx="1060" cy="60" r="1.5" /><circle cx="1120" cy="60" r="1.5" />
+    <circle cx="80" cy="280" r="1.5" /><circle cx="140" cy="280" r="1.5" /><circle cx="1060" cy="280" r="1.5" /><circle cx="1120" cy="280" r="1.5" />
+  </g>
+
+  <!-- Top Pill Badge -->
+  <rect x="445" y="34" width="310" height="30" rx="15" fill="#1a1a1a" stroke="#FF5A1F" stroke-opacity="0.45" stroke-width="1" />
+  <circle cx="466" cy="49" r="4" fill="#FF5A1F" />
+  <text x="605" y="54" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12" font-weight="600" letter-spacing="1.5" fill="#e5e5e5">VEDANT WANKHADE · PORTFOLIO</text>
+
+  <!-- 4-Point Orange Star Accents -->
+  <path d="M165 110 L169 121 L180 125 L169 129 L165 140 L161 129 L150 125 L161 121 Z" fill="#FF5A1F" opacity="0.9" />
+  <path d="M1035 190 L1038 198 L1046 201 L1038 204 L1035 212 L1032 204 L1024 201 L1032 198 Z" fill="#FF5A1F" opacity="0.75" />
+
+  <!-- Main Hero Typography -->
+  <text x="600" y="138" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="58" font-weight="800" letter-spacing="-1.2" fill="#e5e7eb">Full Stack Developer</text>
+  <text x="600" y="206" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="none" stroke="#ffffff" stroke-opacity="0.38" stroke-width="1.6">&amp; UI UX Designer</text>
+
+  <!-- Subtitle -->
+  <text x="600" y="255" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="16" font-weight="500" fill="#a0a0a0">Focused on <tspan fill="#FF5A1F" font-weight="700">Full Stack</tspan> · <tspan fill="#FF5A1F" font-weight="700">AI</tspan> · <tspan fill="#FF5A1F" font-weight="700">UI/UX</tspan>  |  B.Tech CSE '27 (8.74 CGPA)  |  Amravati, India</text>
+
+  <!-- Bottom Accent Line -->
+  <rect x="200" y="302" width="800" height="1.5" fill="url(#accentLine)" />
+</svg>
