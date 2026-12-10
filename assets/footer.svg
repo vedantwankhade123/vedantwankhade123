@@ -1,22 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
   <defs>
-    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="ctaBg" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#0d0d0d" />
-      <stop offset="50%" stop-color="#160c07" />
-      <stop offset="100%" stop-color="#2a1005" />
+      <stop offset="45%" stop-color="#140b07" />
+      <stop offset="80%" stop-color="#4d1c0b" />
+      <stop offset="100%" stop-color="#7c2d12" />
     </linearGradient>
-    <radialGradient id="footerGlow" cx="50%" cy="100%" r="60%">
-      <stop offset="0%" stop-color="#FF5A1F" stop-opacity="0.35" />
+    <radialGradient id="ctaGlow" cx="50%" cy="100%" r="75%">
+      <stop offset="0%" stop-color="#FF5A1F" stop-opacity="0.32" />
+      <stop offset="60%" stop-color="#9a3412" stop-opacity="0.14" />
       <stop offset="100%" stop-color="#0d0d0d" stop-opacity="0" />
     </radialGradient>
+    <filter id="starGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
   </defs>
 
-  <rect width="1200" height="180" rx="18" fill="url(#footerBg)" stroke="#262626" stroke-width="1.2" />
-  <rect width="1200" height="180" rx="18" fill="url(#footerGlow)" />
+  <!-- Card Container -->
+  <rect width="1200" height="320" rx="22" fill="url(#ctaBg)" stroke="#262626" stroke-width="1.5" />
+  <rect width="1200" height="320" rx="22" fill="url(#ctaGlow)" />
 
-  <text x="600" y="55" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Let's build something <tspan fill="#FF5A1F">impactful</tspan> together.</text>
-  <text x="600" y="82" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" fill="#a0a0a0">Full-stack developer crafting projects, interfaces, and AI-powered experiences.</text>
+  <!-- 4-Point Glowing Orange Star -->
+  <path d="M810 42 C812 52 815 55 825 57 C815 59 812 62 810 72 C808 62 805 59 795 57 C805 55 808 52 810 42 Z" fill="#FF5A1F" filter="url(#starGlow)" />
 
-  <!-- Oversized Outlined Watermark -->
-  <text x="600" y="152" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="64" font-weight="900" letter-spacing="2" fill="none" stroke="#FF5A1F" stroke-opacity="0.32" stroke-width="1.4">VEDANT WANKHADE</text>
+  <!-- Centered Two-Line Heading -->
+  <text x="600" y="122" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="46" font-weight="800" letter-spacing="-1" fill="#ffffff">Let’s build something</text>
+  <text x="600" y="176" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="46" font-weight="800" letter-spacing="-1" fill="#ffffff">impactful together.</text>
+
+  <!-- Pill Buttons -->
+  <!-- Contact me (Solid Orange Pill) -->
+  <rect x="466" y="218" width="136" height="44" rx="22" fill="#FF5A1F" />
+  <text x="534" y="245" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Contact me</text>
+
+  <!-- Resume (Dark Outlined Pill) -->
+  <rect x="616" y="218" width="118" height="44" rx="22" fill="#1a0e0a" fill-opacity="0.6" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.2" />
+  <text x="675" y="245" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="#f3f4f6">Resume</text>
 </svg>
