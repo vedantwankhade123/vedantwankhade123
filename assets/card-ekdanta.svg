@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 142" width="1000" height="142">
-  <rect x="1" y="1" width="998" height="140" rx="16" fill="none" stroke="#262626" stroke-width="1.4" />
-  <rect x="26" y="22" width="44" height="30" rx="8" fill="#FF5A1F" />
-  <text x="48" y="42.5" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="15" font-weight="800" fill="#ffffff">02</text>
-  <text x="84" y="44" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="25" font-weight="700" fill="#ffffff">Ekdanta <tspan font-size="17" font-weight="500" fill="#a0a0a0">· E-commerce Website</tspan></text>
-  <text x="26" y="84" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="17.5" fill="#e5e5e5">A client storefront with product browsing, checkout, and secure payments.</text>
-  <text x="26" y="118" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="15.5" font-weight="600" fill="#a0a0a0">Tech: <tspan fill="#ffffff">Next.js · React · Firebase · Tailwind</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 128" width="1000" height="128">
+  <rect x="8" y="14" width="44" height="30" rx="8" fill="#FF5A1F" />
+  <text x="30" y="34.5" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="15" font-weight="800" fill="#ffffff">02</text>
+  <text x="66" y="36" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="25" font-weight="700" fill="#ffffff">Ekdanta <tspan font-size="17" font-weight="500" fill="#a0a0a0">· E-commerce Website</tspan></text>
+  <text x="8" y="76" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="17.5" fill="#e5e5e5">A client storefront with product browsing, checkout, and secure payments.</text>
+  <text x="8" y="110" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="15.5" font-weight="600" fill="#a0a0a0">Tech: <tspan fill="#ffffff">Next.js · React · Firebase · Tailwind</tspan></text>
 </svg>
