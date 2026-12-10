@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://vedantwankhade.netlify.app/">
-    <img src="./assets/hero-banner.svg" alt="Vedant Wankhade — Full Stack Developer & UI UX Designer" width="100%" />
+    <img src="./assets/hero-banner.png" alt="Vedant Wankhade — Full Stack Developer & UI UX Designer" width="100%" />
   </a>
 
   <br />
@@ -205,6 +205,16 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=vedantwankhade123&hide_border=true&background=0d0d0d&ring=FF5A1F&fire=FF5A1F&currStreakLabel=FF5A1F&sideLabels=e5e5e5&currStreakNum=ffffff&sideNums=ffffff&dates=a0a0a0">
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=vedantwankhade123&hide_border=true&background=00000000&ring=FF5A1F&fire=FF5A1F&currStreakLabel=FF5A1F">
     <img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=vedantwankhade123&hide_border=true&background=0d0d0d&ring=FF5A1F&fire=FF5A1F&currStreakLabel=FF5A1F&sideLabels=e5e5e5&currStreakNum=ffffff&sideNums=ffffff&dates=a0a0a0">
+  </picture>
+</div>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=vedantwankhade123&bg_color=0d0d0d&color=FF5A1F&line=FF5A1F&point=ffffff&area=true&area_color=FF5A1F&hide_border=true&custom_title=Commit%20%26%20Contribution%20Activity">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=vedantwankhade123&bg_color=ffffff&color=FF5A1F&line=FF5A1F&point=111111&area=true&area_color=FF5A1F&hide_border=true&custom_title=Commit%20%26%20Contribution%20Activity">
+    <img alt="GitHub Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=vedantwankhade123&bg_color=0d0d0d&color=FF5A1F&line=FF5A1F&point=ffffff&area=true&area_color=FF5A1F&hide_border=true&custom_title=Commit%20%26%20Contribution%20Activity" width="100%">
   </picture>
 </div>
 
